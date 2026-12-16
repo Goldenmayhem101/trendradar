@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.dirname(fileURLToPath(import.meta.url));
 const ORIGIN = process.env.SITE_URL || 'https://trendradar.mannohydra.workers.dev';
 const cfg = {
-  root, origin: ORIGIN, name: 'TrendRadar', key: 'tr', themeColor: '#0a1226', mark: '\u{1F4E1}',
+  root, origin: ORIGIN, name: 'TrendRadar', key: 'tr', themeColor: '#0a1226', icon: 'radar', fonts: 'family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800',
   logoHtml: 'Trend<em>Radar</em>', searchPlaceholder: 'Search headlines and topics',
   tagline: 'Short, sourced summaries of what is trending. Every item links to its original source.',
   disclaimer: 'TrendRadar writes its own short summaries and always links to the original publisher. We do not publish rankings, sales or traffic figures of our own. Numbers shown are attributed to the named source and can change. Not financial or professional advice.',
@@ -22,12 +22,13 @@ const month = a => a.date.slice(0, 7);
 const sorted = [...articles].sort((a, b) => (b.date + '-99').slice(0, 10).localeCompare((a.date + '-99').slice(0, 10)));
 const url = a => `/${a.cat}/${a.slug}/`;
 const idx = a => articles.indexOf(a);
-const meta = a => `<span>${esc(a.source)}</span><span>${fmtDate(a.date)}${exact(a) ? '' : '*'}</span>`;
+const meta = a => `<span><i class="icon-newspaper" aria-hidden="true"></i>${esc(a.source)}</span><span><i class="icon-calendar" aria-hidden="true"></i>${fmtDate(a.date)}${exact(a) ? '' : '*'}</span>`;
+const LOOK = { global: ['globe', '#2f7bff'], entertainment: ['clapperboard', '#d6336c'], tech: ['cpu', '#0891b2'], music: ['music', '#8b5cf6'], viral: ['trending-up', '#e5610f'], products: ['shopping-bag', '#0f9d6e'], country: ['map-pin', '#ca8a04'] };
 
-const index = articles.map(a => ({ slug: a.slug, title: a.title, cat: CATS[a.cat], url: url(a), desc: a.summary, tile: '\u{1F4E1}', meta: meta(a), text: [a.country, a.source, CATS[a.cat]].join(' ') }));
+const index = articles.map(a => ({ slug: a.slug, title: a.title, cat: CATS[a.cat], url: url(a), desc: a.summary, tile: LOOK[a.cat][0], hue: LOOK[a.cat][1], meta: meta(a), text: [a.country, a.source, CATS[a.cat]].join(' ') }));
 site.out('assets/js/data.js', `window.SITE_INDEX=${JSON.stringify(index)};window.TR_ARTS=${JSON.stringify(articles.map(a => ({ slug: a.slug, cat: a.cat, country: a.country, month: month(a), date: a.date, title: a.title })))};window.TR_CATS=${JSON.stringify(CATS)};`);
 
-const card = a => `<article class="card" data-cat="${a.cat}" data-country="${esc(a.country)}" data-month="${month(a)}" data-text="${esc((a.title + ' ' + a.summary + ' ' + a.source + ' ' + a.country).toLowerCase())}"><button class="favbtn" data-slug="${a.slug}" aria-pressed="false"></button><div class="tile" aria-hidden="true">\u{1F4E1}</div><a class="cl" href="${url(a)}"><span class="badge">${CATS[a.cat]}</span><h3>${esc(a.title)}</h3><p>${esc(a.summary.split('. ')[0])}.</p><div class="meta">${meta(a)}</div></a></article>`;
+const card = a => `<article class="card" data-cat="${a.cat}" data-country="${esc(a.country)}" data-month="${month(a)}" data-text="${esc((a.title + ' ' + a.summary + ' ' + a.source + ' ' + a.country).toLowerCase())}"><button class="favbtn" data-slug="${a.slug}" aria-pressed="false"></button><div class="tile" style="--h:${LOOK[a.cat][1]}" aria-hidden="true"><i class="icon-${LOOK[a.cat][0]}"></i></div><a class="cl" href="${url(a)}"><span class="badge">${CATS[a.cat]}</span><h3>${esc(a.title)}</h3><p>${esc(a.summary.split('. ')[0])}.</p><div class="meta">${meta(a)}</div></a></article>`;
 const countries = [...new Set(articles.map(a => a.country))].sort();
 const months = [...new Set(articles.map(month))].sort().reverse();
 const monthLabel = m => { const p = m.split('-'); return p.length === 2 ? `${MON[+p[1] - 1]} ${p[0]}` : p[0]; };
@@ -35,12 +36,17 @@ const monthLabel = m => { const p = m.split('-'); return p.length === 2 ? `${MON
 // ---- home
 site.out('index.html', site.shell({
   url: '/', title: 'TrendRadar: sourced summaries of what is trending in news, tech, music and culture', desc: `${articles.length} short summaries across global news, entertainment, tech, music, viral culture and trending products, each linked to its original source with the date shown.`,
-  body: `<section class="hero"><div class="wrap"><h1>What is trending, <em>with the sources</em></h1><p class="lead">${articles.length} short summaries of current stories. Every item names its publisher, shows its date and links to the original.</p>
-<div class="searchbox"><input type="search" placeholder="Search headlines and topics" aria-label="Search" autocomplete="off"><div class="qres"></div></div>
-<div class="chips"><a class="btn" href="/explorer/">Open Trend Explorer</a><a class="btn alt" href="/about/">How we work</a></div></div></section>
-<section class="block"><div class="wrap"><h2>Latest</h2><div class="grid">${sorted.filter(exact).slice(0, 6).map(card).join('')}</div></div></section>
-<section class="block"><div class="wrap"><h2>Browse by topic</h2><div class="chips">${Object.keys(CATS).map(c => `<a class="chip" href="/explorer/?c=${c}">${CATS[c]} (${articles.filter(a => a.cat === c).length})</a>`).join('')}</div></div></section>
-<section class="block hidden"><div class="wrap"><h2>Recently viewed</h2><div class="grid" id="recent"></div></div></section>`, scripts: ['/assets/js/app.js'],
+  body: `<section class="hero"><div class="wrap hgrid"><div>
+<div class="pill"><i class="icon-radar" aria-hidden="true"></i>${articles.length} stories on the radar</div>
+<h1>What is trending, <em>with the sources</em></h1><p class="lead">Short summaries of current stories. Every item names its publisher, shows its date and links to the original.</p>
+<div class="searchbox"><i class="icon-search" aria-hidden="true"></i><input type="search" placeholder="Search headlines and topics" aria-label="Search" autocomplete="off"><div class="qres"></div></div>
+<div class="try"><span>Try:</span><a href="/explorer/?c=tech">Tech</a><a href="/explorer/?c=entertainment">Entertainment</a><a href="/explorer/?c=music">Music</a><a href="/explorer/">Trend Explorer</a></div>
+<div class="trust"><span><i class="icon-link" aria-hidden="true"></i>Every story linked</span><span><i class="icon-calendar" aria-hidden="true"></i>Dates shown</span><span><i class="icon-shield-check" aria-hidden="true"></i>No made-up rankings</span></div></div>
+<div class="vis" aria-hidden="true">${sorted.filter(exact).filter((a, i, l) => l.findIndex(x => x.cat === a.cat) === i).slice(0, 3).map((a, i) => `<div class="fc fc${i + 1}"><h4><span class="ic" style="--h:${LOOK[a.cat][1]}"><i class="icon-${LOOK[a.cat][0]}"></i></span>${CATS[a.cat]}</h4><p class="peek">${esc(a.title)}</p><div class="mini"><span>${esc(a.source)}</span><span>${fmtDate(a.date)}</span></div></div>`).join('')}</div></div></section>
+<section class="block"><div class="wrap"><div class="sh"><div><h2>Latest</h2><p>Newest first.</p></div><a href="/explorer/">All stories <i class="icon-arrow-right" aria-hidden="true"></i></a></div><div class="grid">${sorted.filter(exact).slice(0, 6).map(card).join('')}</div></div></section>
+<section class="block"><div class="wrap"><div class="sh"><div><h2>Browse by topic</h2></div></div><div class="cats">${Object.keys(CATS).map(c => `<a class="cat" style="--h:${LOOK[c][1]}" href="/explorer/?c=${c}"><span class="ic"><i class="icon-${LOOK[c][0]}" aria-hidden="true"></i></span><b>${CATS[c]}</b><small>${articles.filter(a => a.cat === c).length} stories</small></a>`).join('')}<a class="cat" href="/explorer/"><span class="ic"><i class="icon-search" aria-hidden="true"></i></span><b>Trend Explorer</b><small>Filter by country and date</small></a></div></div></section>
+<section class="block hidden"><div class="wrap"><div class="sh"><h2>Recently viewed</h2></div><div class="grid" id="recent"></div></div></section>
+<section class="block"><div class="wrap why"><div><i class="icon-link" aria-hidden="true"></i><b>Sourced</b><p>Summaries are in our own words and point you to the original publisher.</p></div><div><i class="icon-calendar" aria-hidden="true"></i><b>Dated</b><p>If we could not confirm the exact day, we show the month and mark it.</p></div><div><i class="icon-lock" aria-hidden="true"></i><b>No account</b><p>Saved stories stay in your own browser.</p></div></div></section>`, scripts: ['/assets/js/app.js'],
 }));
 
 // ---- explorer

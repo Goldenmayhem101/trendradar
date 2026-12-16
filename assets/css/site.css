@@ -1,4 +1,4 @@
-.hero h1{max-width:760px}
+.fc .peek{font:700 1.02rem/1.35 var(--display);margin:0 0 12px}
 .tools select,.tools input{min-width:150px}
 .ex{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:16px 0}
 .fgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}

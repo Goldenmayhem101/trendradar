@@ -10,25 +10,30 @@
 <meta property="og:title" content="Methodology | TrendRadar"><meta property="og:description" content="How TrendRadar selects, summarises and attributes stories."><meta property="og:type" content="website"><meta property="og:url" content="https://trendradar.mannohydra.workers.dev/about/"><meta property="og:site_name" content="TrendRadar">
 <meta name="theme-color" content="#0a1226">
 <script>(function(){try{var t=JSON.parse(localStorage.getItem('tr:theme')||'null');if(!t)t='dark';document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/vendor/lucide.css">
 <link rel="stylesheet" href="/assets/css/theme.css"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/site.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
-<a class="logo" href="/" aria-label="TrendRadar home"><b aria-hidden="true">📡</b>Trend<em>Radar</em></a>
-<div class="searchbox"><input type="search" placeholder="Search headlines and topics" aria-label="Search TrendRadar" autocomplete="off"><div class="qres" role="listbox"></div></div>
+<a class="logo" href="/" aria-label="TrendRadar home"><b aria-hidden="true"><i class="icon-radar"></i></b><span>Trend<em>Radar</em></span></a>
 <nav class="main" aria-label="Main"><a href="/explorer/">Trend Explorer</a><a href="/favorites/">Saved</a><a href="/about/" aria-current="page">Methodology</a></nav>
+<div class="searchbox"><i class="icon-search" aria-hidden="true"></i><input type="search" placeholder="Search" aria-label="Search TrendRadar" autocomplete="off"><div class="qres" role="listbox"></div></div>
 <button class="iconbtn" id="themebtn" type="button" aria-label="Switch theme"></button>
-</div></header>
+<button class="iconbtn" id="menubtn" type="button" aria-label="Open menu" aria-expanded="false"><i class="icon-menu" aria-hidden="true"></i></button>
+</div><nav class="drawer" id="drawer" aria-label="Menu"><a href="/explorer/">Trend Explorer</a><a href="/favorites/">Saved</a><a href="/about/" aria-current="page">Methodology</a></nav></header>
 <main id="main">
 <div class="wrap" style="max-width:760px;padding-top:30px"><h1>Methodology</h1><p>TrendRadar is a small, independent reading list. Each entry is a short summary we wrote ourselves of one article from a named publisher, with a link to the original.</p><h2>What we do</h2><ul><li>Name the publisher and show the publication date. Where a publisher blocked automated checks, we show only the month and mark it with an asterisk.</li><li>Label each item as reporting, official data, commentary or a shopping guide.</li><li>Attribute every number to its source. We do not invent rankings, sales figures or traffic statistics.</li></ul><h2>What we do not do</h2><ul><li>We do not copy articles. Summaries are short and in our own words; read the original for the full story.</li><li>We do not claim summaries are current. Stories change, so always check the source.</li></ul><h2>Corrections</h2><p>If a summary misstates its source, tell us and we will fix it.</p></div>
 </main>
 <footer class="foot"><div class="wrap">
-<p><strong>TrendRadar</strong> &mdash; Short, sourced summaries of what is trending. Every item links to its original source.</p>
-<p>TrendRadar writes its own short summaries and always links to the original publisher. We do not publish rankings, sales or traffic figures of our own. Numbers shown are attributed to the named source and can change. Not financial or professional advice.</p>
-<p><a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/sitemap.xml">Sitemap</a></p>
-<p>&copy; 2026 TrendRadar</p>
+<div class="fg">
+<div><a class="logo" href="/"><b aria-hidden="true"><i class="icon-radar"></i></b><span>Trend<em>Radar</em></span></a><p style="max-width:36ch;margin:0">Short, sourced summaries of what is trending. Every item links to its original source.</p></div>
+<div><h5>Explore</h5><ul><li><a href="/explorer/">Trend Explorer</a></li><li><a href="/favorites/">Saved</a></li><li><a href="/about/">Methodology</a></li></ul></div>
+<div><h5>Site</h5><ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<div class="legal"><p>TrendRadar writes its own short summaries and always links to the original publisher. We do not publish rankings, sales or traffic figures of our own. Numbers shown are attributed to the named source and can change. Not financial or professional advice.</p><span>&copy; 2026 TrendRadar</span></div>
 </div></footer>
 <script>window.SITE={key:'tr',prefix:'',slug:null};</script>
 <script src="/assets/js/data.js"></script>
