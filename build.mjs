@@ -1,0 +1,86 @@
+// TrendRadar static site generator. Run: node build.mjs
+import { makeSite, esc } from './lib.mjs';
+import { articles, CATS } from './data/articles.mjs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.dirname(fileURLToPath(import.meta.url));
+const ORIGIN = process.env.SITE_URL || 'https://trendradar.mannohydra.workers.dev';
+const cfg = {
+  root, origin: ORIGIN, name: 'TrendRadar', key: 'tr', themeColor: '#0a1226', mark: '\u{1F4E1}',
+  logoHtml: 'Trend<em>Radar</em>', searchPlaceholder: 'Search headlines and topics',
+  tagline: 'Short, sourced summaries of what is trending. Every item links to its original source.',
+  disclaimer: 'TrendRadar writes its own short summaries and always links to the original publisher. We do not publish rankings, sales or traffic figures of our own. Numbers shown are attributed to the named source and can change. Not financial or professional advice.',
+  nav: [{ href: '/explorer/', label: 'Trend Explorer' }, { href: '/favorites/', label: 'Saved' }, { href: '/about/', label: 'Methodology' }],
+  analytics: process.env.ANALYTICS || '',
+};
+const site = makeSite(cfg);
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const fmtDate = d => { const p = d.split('-'); if (p.length === 3) return `${MON[+p[1] - 1]} ${+p[2]}, ${p[0]}`; if (p.length === 2) return `${MON[+p[1] - 1]} ${p[0]}`; return p[0]; };
+const exact = a => a.date.length === 10;
+const month = a => a.date.slice(0, 7);
+const sorted = [...articles].sort((a, b) => (b.date + '-99').slice(0, 10).localeCompare((a.date + '-99').slice(0, 10)));
+const url = a => `/${a.cat}/${a.slug}/`;
+const idx = a => articles.indexOf(a);
+const meta = a => `<span>${esc(a.source)}</span><span>${fmtDate(a.date)}${exact(a) ? '' : '*'}</span>`;
+
+const index = articles.map(a => ({ slug: a.slug, title: a.title, cat: CATS[a.cat], url: url(a), desc: a.summary, tile: '\u{1F4E1}', meta: meta(a), text: [a.country, a.source, CATS[a.cat]].join(' ') }));
+site.out('assets/js/data.js', `window.SITE_INDEX=${JSON.stringify(index)};window.TR_ARTS=${JSON.stringify(articles.map(a => ({ slug: a.slug, cat: a.cat, country: a.country, month: month(a), date: a.date, title: a.title })))};window.TR_CATS=${JSON.stringify(CATS)};`);
+
+const card = a => `<article class="card" data-cat="${a.cat}" data-country="${esc(a.country)}" data-month="${month(a)}" data-text="${esc((a.title + ' ' + a.summary + ' ' + a.source + ' ' + a.country).toLowerCase())}"><button class="favbtn" data-slug="${a.slug}" aria-pressed="false"></button><div class="tile" aria-hidden="true">\u{1F4E1}</div><a class="cl" href="${url(a)}"><span class="badge">${CATS[a.cat]}</span><h3>${esc(a.title)}</h3><p>${esc(a.summary.split('. ')[0])}.</p><div class="meta">${meta(a)}</div></a></article>`;
+const countries = [...new Set(articles.map(a => a.country))].sort();
+const months = [...new Set(articles.map(month))].sort().reverse();
+const monthLabel = m => { const p = m.split('-'); return p.length === 2 ? `${MON[+p[1] - 1]} ${p[0]}` : p[0]; };
+
+// ---- home
+site.out('index.html', site.shell({
+  url: '/', title: 'TrendRadar: sourced summaries of what is trending in news, tech, music and culture', desc: `${articles.length} short summaries across global news, entertainment, tech, music, viral culture and trending products, each linked to its original source with the date shown.`,
+  body: `<section class="hero"><div class="wrap"><h1>What is trending, <em>with the sources</em></h1><p class="lead">${articles.length} short summaries of current stories. Every item names its publisher, shows its date and links to the original.</p>
+<div class="searchbox"><input type="search" placeholder="Search headlines and topics" aria-label="Search" autocomplete="off"><div class="qres"></div></div>
+<div class="chips"><a class="btn" href="/explorer/">Open Trend Explorer</a><a class="btn alt" href="/about/">How we work</a></div></div></section>
+<section class="block"><div class="wrap"><h2>Latest</h2><div class="grid">${sorted.filter(exact).slice(0, 6).map(card).join('')}</div></div></section>
+<section class="block"><div class="wrap"><h2>Browse by topic</h2><div class="chips">${Object.keys(CATS).map(c => `<a class="chip" href="/explorer/?c=${c}">${CATS[c]} (${articles.filter(a => a.cat === c).length})</a>`).join('')}</div></div></section>
+<section class="block hidden"><div class="wrap"><h2>Recently viewed</h2><div class="grid" id="recent"></div></div></section>`, scripts: ['/assets/js/app.js'],
+}));
+
+// ---- explorer
+site.out('explorer/index.html', site.shell({
+  url: '/explorer/', title: 'Trend Explorer: filter stories by country, category and date | TrendRadar', desc: 'Filter TrendRadar summaries by country, category and month. Every story links to its original source.',
+  body: `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / Trend Explorer</div><h1>Trend Explorer</h1>
+<div class="ex"><div class="fgrid"><div><label for="xc">Category</label><select id="xc"><option value="">All categories</option>${Object.keys(CATS).map(c => `<option value="${c}">${CATS[c]}</option>`).join('')}</select></div><div><label for="xn">Country</label><select id="xn"><option value="">All countries</option>${countries.map(c => `<option>${esc(c)}</option>`).join('')}</select></div><div><label for="xm">Date</label><select id="xm"><option value="">Any date</option>${months.map(m => `<option value="${m}">${monthLabel(m)}</option>`).join('')}</select></div><div><label for="xq">Search</label><input id="xq" type="search" placeholder="Filter by keyword"></div></div></div>
+<p><strong id="xcount"></strong> <span class="dnote">* month only: exact publication day not verified.</span></p>
+<div class="grid" id="art-list">${sorted.map(card).join('')}</div><div id="xnone" class="empty hidden">No stories match those filters.</div></div>`, scripts: ['/assets/js/app.js'],
+}));
+
+// ---- articles
+for (const a of articles) {
+  const rel = articles.filter(x => x.slug !== a.slug && (x.cat === a.cat || x.country === a.country)).slice(0, 3);
+  const ld = { '@context': 'https://schema.org', '@type': 'WebPage', name: a.title, description: a.summary, ...(exact(a) ? { datePublished: a.date } : {}), citation: a.url };
+  site.out(`${a.cat}/${a.slug}/index.html`, site.shell({
+    url: url(a), slug: a.slug, ogType: 'article', jsonld: ld, title: `${a.title} | TrendRadar`, desc: a.summary.slice(0, 200),
+    body: `<div class="wrap" style="max-width:820px"><div class="crumbs"><a href="/">Home</a> / <a href="/explorer/?c=${a.cat}">${CATS[a.cat]}</a></div>
+<span class="badge">${CATS[a.cat]}</span><h1>${esc(a.title)}</h1>
+<p class="byline"><span class="tag">${esc(a.type)}</span><span class="tag">${esc(a.country)}</span>Source: <strong>${esc(a.source)}</strong> &middot; ${exact(a) ? fmtDate(a.date) : fmtDate(a.date) + ' (exact day not verified)'}</p>
+<div class="panel"><h2>Summary</h2><p>${esc(a.summary)}</p></div>
+<div class="panel"><h2>Context and caveats</h2><p>${esc(a.context)}</p></div>
+<div class="tools noprint"><a class="btn srcbtn" href="${a.url}" rel="noopener" target="_blank">Read the original at ${esc(a.source)}</a><button class="btn alt favbtn" style="position:static;width:auto;height:auto;padding:10px 16px;border-radius:12px" data-slug="${a.slug}" aria-pressed="false"></button></div>
+<p class="dnote">This is our own short summary of the linked article and may not include later updates. For the full, current story, use the source link.</p>
+${rel.length ? `<div class="panel noprint"><h3>Related</h3>${rel.map(x => `<p><a href="${url(x)}">${esc(x.title)}</a></p>`).join('')}</div>` : ''}</div>`, scripts: ['/assets/js/app.js'],
+  }));
+}
+
+site.out('favorites/index.html', site.shell({
+  url: '/favorites/', title: 'Saved stories | TrendRadar', desc: 'Your saved TrendRadar stories, stored on this device.', noindex: true,
+  body: `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / Saved</div><h1>Saved stories</h1><div class="grid" id="favs"></div></div>`, scripts: ['/assets/js/app.js'],
+}));
+const simple = (u, title, desc, html) => site.out(`${u}index.html`, site.shell({ url: u, title: `${title} | TrendRadar`, desc, body: `<div class="wrap" style="max-width:760px;padding-top:30px">${html}</div>` }));
+simple('/about/', 'Methodology', 'How TrendRadar selects, summarises and attributes stories.', `<h1>Methodology</h1><p>TrendRadar is a small, independent reading list. Each entry is a short summary we wrote ourselves of one article from a named publisher, with a link to the original.</p><h2>What we do</h2><ul><li>Name the publisher and show the publication date. Where a publisher blocked automated checks, we show only the month and mark it with an asterisk.</li><li>Label each item as reporting, official data, commentary or a shopping guide.</li><li>Attribute every number to its source. We do not invent rankings, sales figures or traffic statistics.</li></ul><h2>What we do not do</h2><ul><li>We do not copy articles. Summaries are short and in our own words; read the original for the full story.</li><li>We do not claim summaries are current. Stories change, so always check the source.</li></ul><h2>Corrections</h2><p>If a summary misstates its source, tell us and we will fix it.</p>`);
+simple('/privacy/', 'Privacy', 'TrendRadar privacy information.', `<h1>Privacy</h1><p>TrendRadar does not ask you to create an account. Saved stories, recently viewed items and your theme choice are stored in your own browser (local storage) and not sent to our servers. The site may use privacy-friendly, cookieless analytics to count visits.</p>`);
+site.out('404.html', site.shell({ url: '/404.html', noindex: true, title: 'Page not found | TrendRadar', desc: 'Page not found.', body: `<div class="wrap" style="padding:60px 18px;text-align:center"><h1>Signal lost</h1><p><a class="btn" href="/explorer/">Open Trend Explorer</a></p></div>` }));
+
+site.finish();
+console.log(`TrendRadar: ${articles.length} articles, ${site.pages.length} indexable pages`);
+
+// TrendRadar defaults to the dark navy theme unless the visitor chose light.
+import fs from 'node:fs';
+(function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (f.name === 'node_modules' || f.name.startsWith('.')) continue; const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (f.name.endsWith('.html')) { const s = fs.readFileSync(p, 'utf8'), t = s.replace("matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'", "'dark'").replace('data-theme="light"', 'data-theme="dark"'); if (t !== s) fs.writeFileSync(p, t); } } })(root);

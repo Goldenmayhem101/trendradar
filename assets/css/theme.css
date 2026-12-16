@@ -1,0 +1,2 @@
+:root{--bg:#0a1226;--card:#111c38;--soft:#16264a;--text:#eaf0ff;--muted:#9fb0d6;--line:#22345f;--accent:#ff4d7d;--accent2:#35d0ff;--link:#7fd8ff;--hero:linear-gradient(135deg,#14255a,#0a1226 70%);--radius:14px;--display:Georgia,"Times New Roman",serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--tilebg:#16264a;--ls:-.01em}
+[data-theme=light]{--bg:#f4f6fc;--card:#fff;--soft:#e6ecfb;--text:#0e1a3a;--muted:#55648a;--line:#d3dcf2;--accent:#d6285a;--accent2:#0a7ea4;--link:#0a5f8a;--hero:linear-gradient(135deg,#dbe5ff,#f4f6fc 70%);--tilebg:#e6ecfb}

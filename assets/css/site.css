@@ -1,0 +1,10 @@
+.hero h1{max-width:760px}
+.tools select,.tools input{min-width:150px}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:16px 0}
+.fgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.fgrid label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px}.fgrid select,.fgrid input{width:100%}
+.byline{color:var(--muted);font-size:.9rem;margin:6px 0 14px}
+.srcbtn{display:inline-block;margin-top:10px}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--muted);margin-right:6px}
+.dnote{font-size:.8rem;color:var(--muted)}
+.ghead .favbtn{position:static}
