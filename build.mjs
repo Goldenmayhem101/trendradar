@@ -1,5 +1,6 @@
 // TrendRadar static site generator. Run: node build.mjs
 import { makeSite, esc } from './lib.mjs';
+import { liveSection, livePage } from './live.mjs';
 import { articles, CATS } from './data/articles.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,8 +11,8 @@ const cfg = {
   root, origin: ORIGIN, name: 'TrendRadar', key: 'tr', themeColor: '#0a1226', icon: 'radar', fonts: 'family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800',
   logoHtml: 'Trend<em>Radar</em>', searchPlaceholder: 'Search headlines and topics',
   tagline: 'Short, sourced summaries of what is trending. Every item links to its original source.',
-  disclaimer: 'TrendRadar writes its own short summaries and always links to the original publisher. We do not publish rankings, sales or traffic figures of our own. Numbers shown are attributed to the named source and can change. Not financial or professional advice.',
-  nav: [{ href: '/explorer/', label: 'Trend Explorer' }, { href: '/favorites/', label: 'Saved' }, { href: '/about/', label: 'Methodology' }],
+  disclaimer: 'TrendRadar writes its own short summaries and always links to the original publisher. We do not publish rankings, sales or traffic figures of our own. Numbers shown are attributed to the named source and can change. Not financial or professional advice. Live headlines are pulled automatically from publishers\' feeds and are not summarised or checked by TrendRadar.',
+  nav: [{ href: '/latest/', label: 'Live' }, { href: '/explorer/', label: 'Trend Explorer' }, { href: '/favorites/', label: 'Saved' }, { href: '/about/', label: 'Methodology' }],
   analytics: process.env.ANALYTICS || '',
 };
 const site = makeSite(cfg);
@@ -45,6 +46,7 @@ site.out('index.html', site.shell({
 <div class="vis" aria-hidden="true">${sorted.filter(exact).filter((a, i, l) => l.findIndex(x => x.cat === a.cat) === i).slice(0, 3).map((a, i) => `<div class="fc fc${i + 1}"><h4><span class="ic" style="--h:${LOOK[a.cat][1]}"><i class="icon-${LOOK[a.cat][0]}"></i></span>${CATS[a.cat]}</h4><p class="peek">${esc(a.title)}</p><div class="mini"><span>${esc(a.source)}</span><span>${fmtDate(a.date)}</span></div></div>`).join('')}</div></div></section>
 <section class="block"><div class="wrap"><div class="sh"><div><h2>Latest</h2><p>Newest first.</p></div><a href="/explorer/">All stories <i class="icon-arrow-right" aria-hidden="true"></i></a></div><div class="grid">${sorted.filter(exact).slice(0, 6).map(card).join('')}</div></div></section>
 <section class="block"><div class="wrap"><div class="sh"><div><h2>Browse by topic</h2></div></div><div class="cats">${Object.keys(CATS).map(c => `<a class="cat" style="--h:${LOOK[c][1]}" href="/explorer/?c=${c}"><span class="ic"><i class="icon-${LOOK[c][0]}" aria-hidden="true"></i></span><b>${CATS[c]}</b><small>${articles.filter(a => a.cat === c).length} stories</small></a>`).join('')}<a class="cat" href="/explorer/"><span class="ic"><i class="icon-search" aria-hidden="true"></i></span><b>Trend Explorer</b><small>Filter by country and date</small></a></div></div></section>
+${liveSection("Live headlines", "Updated automatically every few hours.")}
 <section class="block hidden"><div class="wrap"><div class="sh"><h2>Recently viewed</h2></div><div class="grid" id="recent"></div></div></section>
 <section class="block"><div class="wrap why"><div><i class="icon-link" aria-hidden="true"></i><b>Sourced</b><p>Summaries are in our own words and point you to the original publisher.</p></div><div><i class="icon-calendar" aria-hidden="true"></i><b>Dated</b><p>If we could not confirm the exact day, we show the month and mark it.</p></div><div><i class="icon-lock" aria-hidden="true"></i><b>No account</b><p>Saved stories stay in your own browser.</p></div></div></section>`, scripts: ['/assets/js/app.js'],
 }));
@@ -84,6 +86,7 @@ simple('/about/', 'Methodology', 'How TrendRadar selects, summarises and attribu
 simple('/privacy/', 'Privacy', 'TrendRadar privacy information.', `<h1>Privacy</h1><p>TrendRadar does not ask you to create an account. Saved stories, recently viewed items and your theme choice are stored in your own browser (local storage) and not sent to our servers. The site may use privacy-friendly, cookieless analytics to count visits.</p>`);
 site.out('404.html', site.shell({ url: '/404.html', noindex: true, title: 'Page not found | TrendRadar', desc: 'Page not found.', body: `<div class="wrap" style="padding:60px 18px;text-align:center"><h1>Signal lost</h1><p><a class="btn" href="/explorer/">Open Trend Explorer</a></p></div>` }));
 
+livePage(site, cfg.name, "Live headlines", "Headlines pulled automatically from publishers' feeds. Each link opens the original story.");
 site.finish();
 console.log(`TrendRadar: ${articles.length} articles, ${site.pages.length} indexable pages`);
 

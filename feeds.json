@@ -1,0 +1,42 @@
+{
+ "perFeed": 10,
+ "max": 90,
+ "maxDays": 7,
+ "feeds": [
+  {
+   "source": "BBC News",
+   "topic": "World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "source": "NPR",
+   "topic": "World",
+   "url": "https://feeds.npr.org/1004/rss.xml"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "World",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "url": "https://techcrunch.com/feed/"
+  },
+  {
+   "source": "The Verge",
+   "topic": "Tech",
+   "url": "https://www.theverge.com/rss/index.xml"
+  },
+  {
+   "source": "NPR Music",
+   "topic": "Music",
+   "url": "https://feeds.npr.org/1039/rss.xml"
+  },
+  {
+   "source": "NPR Culture",
+   "topic": "Culture",
+   "url": "https://feeds.npr.org/1048/rss.xml"
+  }
+ ]
+}
