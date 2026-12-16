@@ -5,7 +5,7 @@
   if (list) {
     var cards = [].slice.call(list.children), qs = new URLSearchParams(location.search);
     var sc = document.getElementById('xc'), sn = document.getElementById('xn'), sm = document.getElementById('xm'), sq = document.getElementById('xq'), cnt = document.getElementById('xcount');
-    sc.value = qs.get('c') || ''; sn.value = qs.get('n') || '';
+    sc.value = qs.get('c') || ''; sq.value = qs.get('q') || ''; sn.value = qs.get('n') || '';
     function apply() {
       var n = 0, w = sq.value.toLowerCase().split(/\s+/).filter(Boolean);
       cards.forEach(function (el) {
