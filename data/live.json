@@ -1,6 +1,237 @@
 {
- "updated": "2026-12-17T19:57:57.732Z",
+ "updated": "2026-12-18T00:59:54.304Z",
  "items": [
+  {
+   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-18T00:42:48.000Z"
+  },
+  {
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-18T00:34:48.000Z"
+  },
+  {
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-18T00:32:48.000Z"
+  },
+  {
+   "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+   "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-18T00:21:30.000Z"
+  },
+  {
+   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-18T00:17:57.000Z"
+  },
+  {
+   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+   "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-18T00:07:56.000Z"
+  },
+  {
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-18T00:02:50.000Z"
+  },
+  {
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "title": "New climate fund approves first tranche of $84m for five countries",
+   "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-17T23:59:52.000Z"
+  },
+  {
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-17T23:57:19.000Z"
+  },
+  {
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-17T23:52:44.000Z"
+  },
+  {
+   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+   "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-17T23:28:08.000Z"
+  },
+  {
+   "title": "As a kid, she said she'd show them. As an adult she did",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6083908/as-a-kid-she-said-shed-show-them-as-an-adult-she-did",
+   "source": "NPR Culture",
+   "topic": "Culture",
+   "date": "2026-12-17T23:23:51.000Z"
+  },
+  {
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-17T23:22:33.000Z"
+  },
+  {
+   "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+   "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-17T23:05:35.000Z"
+  },
+  {
+   "title": "Netflix will stream the World Cup in 2030 and 2034",
+   "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-17T23:04:20.000Z"
+  },
+  {
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-17T22:55:45.000Z"
+  },
+  {
+   "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-17T22:40:03.000Z"
+  },
+  {
+   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-17T22:31:11.000Z"
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-17T22:16:36.000Z"
+  },
+  {
+   "title": "Trump blasts Congress for overriding his Epstein files bill",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-17T22:16:29.000Z"
+  },
+  {
+   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-17T22:13:02.000Z"
+  },
+  {
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "source": "NPR",
+   "topic": "World",
+   "date": "2026-12-17T22:09:22.000Z"
+  },
+  {
+   "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+   "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-17T22:00:03.000Z"
+  },
+  {
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-17T21:56:23.000Z"
+  },
+  {
+   "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+   "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-17T21:46:18.000Z"
+  },
+  {
+   "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+   "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-17T21:18:33.000Z"
+  },
+  {
+   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+   "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-17T21:03:48.000Z"
+  },
+  {
+   "title": "I’ve tested many Switch 2 controllers, and these are the best",
+   "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-17T21:00:00.000Z"
+  },
+  {
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-17T20:58:38.000Z"
+  },
+  {
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-17T20:52:29.000Z"
+  },
+  {
+   "title": "At least 13 killed by mudslide in Peruvian Andes",
+   "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-17T20:51:07.000Z"
+  },
+  {
+   "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+   "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-17T20:15:00.000Z"
+  },
   {
    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -9,18 +240,18 @@
    "date": "2026-12-17T19:55:41.000Z"
   },
   {
+   "title": "Musical gifts for Christmas present, inspired by Christmases past",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078882/christmas-music-with-kat-edmonson",
+   "source": "NPR Music",
+   "topic": "Music",
+   "date": "2026-12-17T19:54:07.000Z"
+  },
+  {
    "title": "Small pipes could be a big business—if Autofac can automate it",
    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "source": "TechCrunch",
    "topic": "Tech",
    "date": "2026-12-17T19:30:32.000Z"
-  },
-  {
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T19:29:17.000Z"
   },
   {
    "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
@@ -70,13 +301,6 @@
    "source": "Al Jazeera",
    "topic": "World",
    "date": "2026-12-17T18:28:15.000Z"
-  },
-  {
-   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T18:26:09.000Z"
   },
   {
    "title": "Qatar grant aims to ease Gaza’s fuel crisis",
@@ -163,17 +387,17 @@
    "date": "2026-12-17T17:30:00.000Z"
   },
   {
-   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-17T17:00:00.000Z"
-  },
-  {
    "title": "Tiny Desk Radio: Yola, Carín León, Chris Stapleton",
    "link": "https://www.npr.org/2026/12/17/g-s1-159934/tiny-desk-radio-yola-carin-leon-chris-stapleton",
    "source": "NPR Music",
    "topic": "Music",
+   "date": "2026-12-17T17:00:00.000Z"
+  },
+  {
+   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+   "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+   "source": "TechCrunch",
+   "topic": "Tech",
    "date": "2026-12-17T17:00:00.000Z"
   },
   {
@@ -406,230 +630,6 @@
    "source": "The Verge",
    "topic": "Tech",
    "date": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-   "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T11:56:50.000Z"
-  },
-  {
-   "title": "Google is limiting Search results for users who aren’t signed in",
-   "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-17T11:26:21.000Z"
-  },
-  {
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T11:20:14.000Z"
-  },
-  {
-   "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-   "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T10:59:20.000Z"
-  },
-  {
-   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-   "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T10:55:00.000Z"
-  },
-  {
-   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-17T10:22:33.000Z"
-  },
-  {
-   "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T10:12:48.000Z"
-  },
-  {
-   "title": "How did music get political in 2026?",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-5946836/macklemore-olivia-rodrigo-politics-music-2026",
-   "source": "NPR Music",
-   "topic": "Music",
-   "date": "2026-12-17T10:00:00.000Z"
-  },
-  {
-   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-17T09:26:44.000Z"
-  },
-  {
-   "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-17T09:21:11.000Z"
-  },
-  {
-   "title": "Tunisia is in revolt again, but this time it is different",
-   "link": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T06:25:33.000Z"
-  },
-  {
-   "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-   "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T05:59:54.000Z"
-  },
-  {
-   "title": "Why are the Houthis targeting Yemen’s coastguard?",
-   "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T05:40:54.000Z"
-  },
-  {
-   "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-   "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T05:31:23.000Z"
-  },
-  {
-   "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
-   "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T05:09:15.000Z"
-  },
-  {
-   "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
-   "link": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T05:01:19.000Z"
-  },
-  {
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-17T04:53:24.000Z"
-  },
-  {
-   "title": "Former marine extradited to US over China pilot training allegations",
-   "link": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T04:47:38.000Z"
-  },
-  {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T04:43:02.000Z"
-  },
-  {
-   "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
-   "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T04:29:46.000Z"
-  },
-  {
-   "title": "Arabs bear the brunt of anti-govt protests in Israel",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T04:17:18.000Z"
-  },
-  {
-   "title": "PSG beat Sundowns to retain Intercontinental Cup title",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-17T03:48:46.000Z"
-  },
-  {
-   "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-   "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T02:00:49.000Z"
-  },
-  {
-   "title": "Two catchy songs, one familiar tune and a $10m dispute",
-   "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T01:51:07.000Z"
-  },
-  {
-   "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T01:42:43.000Z"
-  },
-  {
-   "title": "Young Africans hired to play video games for Chinese players",
-   "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T01:28:36.000Z"
-  },
-  {
-   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-   "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-17T01:25:21.000Z"
-  },
-  {
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-17T01:09:22.000Z"
-  },
-  {
-   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T00:59:09.000Z"
-  },
-  {
-   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-   "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-17T00:30:57.000Z"
-  },
-  {
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-17T00:21:58.000Z"
-  },
-  {
-   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-16T23:35:16.000Z"
   }
  ]
 }
