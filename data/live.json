@@ -1,8 +1,134 @@
 {
- "updated": "2026-12-19T12:46:21.087Z",
+ "updated": "2026-12-19T17:19:17.705Z",
  "items": [
   {
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T16:46:55.000Z"
+  },
+  {
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-19T16:20:25.000Z"
+  },
+  {
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-19T15:59:59.000Z"
+  },
+  {
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T15:45:05.000Z"
+  },
+  {
+   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T15:11:58.000Z"
+  },
+  {
+   "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+   "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T15:11:18.000Z"
+  },
+  {
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-19T15:00:00.000Z"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-19T15:00:00.000Z"
+  },
+  {
+   "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+   "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T14:30:00.000Z"
+  },
+  {
+   "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T14:28:08.000Z"
+  },
+  {
+   "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T14:07:34.000Z"
+  },
+  {
+   "title": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-19T14:00:00.000Z"
+  },
+  {
+   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-19T14:00:00.000Z"
+  },
+  {
+   "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T13:41:45.000Z"
+  },
+  {
+   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T13:33:31.000Z"
+  },
+  {
+   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+   "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-19T13:29:43.000Z"
+  },
+  {
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-19T13:01:23.000Z"
+  },
+  {
+   "title": "Our favorite Installer things of 2026",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-19T13:00:00.000Z"
+  },
+  {
+   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "topic": "World",
@@ -37,7 +163,7 @@
    "date": "2026-12-19T12:10:09.000Z"
   },
   {
-   "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+   "title": "As in-laws take their property, these widows have no time to mourn",
    "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "source": "NPR",
    "topic": "World",
@@ -504,132 +630,6 @@
    "source": "BBC News",
    "topic": "World",
    "date": "2026-12-18T15:46:31.000Z"
-  },
-  {
-   "title": "Argentine lawmaker tears UK flag during Falklands debate",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-18T15:38:16.000Z"
-  },
-  {
-   "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-   "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-18T15:33:47.000Z"
-  },
-  {
-   "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-   "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-18T15:21:38.000Z"
-  },
-  {
-   "title": "007 First Light is getting a sequel",
-   "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-18T15:18:04.000Z"
-  },
-  {
-   "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-   "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-18T14:55:45.000Z"
-  },
-  {
-   "title": "Marseille ordered to play European games in empty stadium over fan violence",
-   "link": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-18T14:49:06.000Z"
-  },
-  {
-   "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-18T14:46:22.000Z"
-  },
-  {
-   "title": "US man who faced nine execution dates told by judge he can walk free from court",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-18T14:43:54.000Z"
-  },
-  {
-   "title": "The Snap Specs are a disaster",
-   "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-18T14:39:32.000Z"
-  },
-  {
-   "title": "The first live-action Zelda movie footage is coming next week",
-   "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-18T14:21:39.000Z"
-  },
-  {
-   "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-   "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-18T14:21:37.000Z"
-  },
-  {
-   "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-   "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-18T14:18:28.000Z"
-  },
-  {
-   "title": "Silksong’s first expansion feels like a grand pirate adventure",
-   "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-18T14:00:00.000Z"
-  },
-  {
-   "title": "Springsteen's label was about to drop him. Then came 'Born to Run'",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6083903/springsteens-label-was-about-to-drop-him-then-came-born-to-run",
-   "source": "NPR Music",
-   "topic": "Music",
-   "date": "2026-12-18T13:13:02.000Z"
-  },
-  {
-   "title": "Remembering artist, writer and filmmaker Frank Miller",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-   "source": "NPR Culture",
-   "topic": "Culture",
-   "date": "2026-12-18T13:12:39.000Z"
-  },
-  {
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-18T13:00:03.000Z"
-  },
-  {
-   "title": "Justin Timberlake tells documentary he was abused as a toddler",
-   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-18T12:49:23.000Z"
-  },
-  {
-   "title": "Eight people die as floods hit Tanzania's main city",
-   "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-18T12:34:50.000Z"
   }
  ]
 }
