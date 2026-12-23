@@ -1,6 +1,244 @@
 {
- "updated": "2026-12-23T10:54:23.471Z",
+ "updated": "2026-12-23T19:18:25.331Z",
  "items": [
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-23T18:51:10.000Z"
+  },
+  {
+   "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+   "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T18:47:35.000Z"
+  },
+  {
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T18:43:15.000Z"
+  },
+  {
+   "title": "IBU ban on Russian athletes remains in place after CAS ruling",
+   "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T18:39:31.000Z"
+  },
+  {
+   "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+   "link": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T18:27:32.000Z"
+  },
+  {
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-23T18:12:10.000Z"
+  },
+  {
+   "title": "Argentina approves tax breaks to attract AI data centre investment",
+   "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T17:36:55.000Z"
+  },
+  {
+   "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T16:56:28.000Z"
+  },
+  {
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T16:54:36.000Z"
+  },
+  {
+   "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+   "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T16:46:55.000Z"
+  },
+  {
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-23T16:43:29.000Z"
+  },
+  {
+   "title": "People in Lebanon adapt to protests and road closures",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T16:38:11.000Z"
+  },
+  {
+   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+   "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T16:34:23.000Z"
+  },
+  {
+   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+   "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T16:12:58.000Z"
+  },
+  {
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T16:07:21.000Z"
+  },
+  {
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T16:02:19.000Z"
+  },
+  {
+   "title": "2026, shipped",
+   "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T16:00:00.000Z"
+  },
+  {
+   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+   "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T15:52:23.000Z"
+  },
+  {
+   "title": "Iran’s strategy for a wider war and building economic resilience",
+   "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T15:43:05.000Z"
+  },
+  {
+   "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
+   "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-23T15:35:54.000Z"
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T15:26:37.000Z"
+  },
+  {
+   "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+   "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T15:15:42.000Z"
+  },
+  {
+   "title": "Claude is refusing to do a ton of math now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T15:13:22.000Z"
+  },
+  {
+   "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+   "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T15:00:00.000Z"
+  },
+  {
+   "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+   "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-23T14:24:32.000Z"
+  },
+  {
+   "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T14:08:12.000Z"
+  },
+  {
+   "title": "Friend’s AI pendant is now $999 per month",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T14:03:21.000Z"
+  },
+  {
+   "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+   "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T13:30:00.000Z"
+  },
+  {
+   "title": "The year wearables got creepy",
+   "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-23T13:00:00.000Z"
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T12:36:17.000Z"
+  },
+  {
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "source": "NPR",
+   "topic": "World",
+   "date": "2026-12-23T12:14:37.000Z"
+  },
+  {
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T11:09:01.000Z"
+  },
+  {
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-23T10:54:54.000Z"
+  },
   {
    "title": "This $99 phone has a vibe-codable OS",
    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
@@ -23,11 +261,11 @@
    "date": "2026-12-23T10:26:58.000Z"
   },
   {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "topic": "World",
-   "date": "2026-12-23T10:15:38.000Z"
+   "date": "2026-12-23T10:18:51.000Z"
   },
   {
    "title": "Are the US and Israel shifting strategy in the war on Iran?",
@@ -44,11 +282,11 @@
    "date": "2026-12-23T10:06:54.000Z"
   },
   {
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
+   "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+   "source": "NPR",
    "topic": "World",
-   "date": "2026-12-23T09:34:19.000Z"
+   "date": "2026-12-23T09:41:29.000Z"
   },
   {
    "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
@@ -107,13 +345,6 @@
    "date": "2026-12-23T07:55:25.000Z"
   },
   {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-23T06:15:28.000Z"
-  },
-  {
    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
    "source": "NPR",
@@ -140,13 +371,6 @@
    "source": "Al Jazeera",
    "topic": "World",
    "date": "2026-12-23T01:08:42.000Z"
-  },
-  {
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-23T01:08:35.000Z"
   },
   {
    "title": "SpaceX completes historic double-catch of orbital rocket",
@@ -406,230 +630,6 @@
    "source": "Al Jazeera",
    "topic": "World",
    "date": "2026-12-22T16:40:36.000Z"
-  },
-  {
-   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-   "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-22T16:36:21.000Z"
-  },
-  {
-   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-   "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T16:35:18.000Z"
-  },
-  {
-   "title": "Diego Maradona: The people’s anti-colonial footballer",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T16:03:58.000Z"
-  },
-  {
-   "title": "Amazon is now knocking more than 80 percent off select streaming services",
-   "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T16:00:00.000Z"
-  },
-  {
-   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-22T15:45:15.000Z"
-  },
-  {
-   "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-   "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T15:19:40.000Z"
-  },
-  {
-   "title": "Are we in the middle of the next crypto war?",
-   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-22T15:00:00.000Z"
-  },
-  {
-   "title": "Cheap stuff that doesn’t suck, take 4",
-   "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T14:44:11.000Z"
-  },
-  {
-   "title": "As famine looms, the people of the world's youngest nation are losing hope",
-   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-22T14:43:21.000Z"
-  },
-  {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-22T14:38:28.000Z"
-  },
-  {
-   "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-   "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T14:09:36.000Z"
-  },
-  {
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-22T13:33:18.000Z"
-  },
-  {
-   "title": "Joy Oladokun considers the weight of hope on her latest album",
-   "link": "https://www.npr.org/sections/world-cafe/2026/12/22/nx-s1-6070853/joy-oladokun-album-hope-is-a-heavy-thing",
-   "source": "NPR Music",
-   "topic": "Music",
-   "date": "2026-12-22T13:30:00.000Z"
-  },
-  {
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T13:27:18.000Z"
-  },
-  {
-   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-22T13:19:50.000Z"
-  },
-  {
-   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-22T13:13:23.000Z"
-  },
-  {
-   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-22T13:10:33.000Z"
-  },
-  {
-   "title": "The Arc browser is dead. It’s also everywhere",
-   "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T13:00:00.000Z"
-  },
-  {
-   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-22T12:57:35.000Z"
-  },
-  {
-   "title": "The danger in Surprise",
-   "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T12:30:00.000Z"
-  },
-  {
-   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-22T12:16:06.000Z"
-  },
-  {
-   "title": "The smart home in 2026 was all talk",
-   "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T12:00:00.000Z"
-  },
-  {
-   "title": "Meta Muses can now talk to each other",
-   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-22T10:41:22.000Z"
-  },
-  {
-   "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T10:24:45.000Z"
-  },
-  {
-   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-   "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T10:18:30.000Z"
-  },
-  {
-   "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-   "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T09:56:59.000Z"
-  },
-  {
-   "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-   "link": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T09:51:07.000Z"
-  },
-  {
-   "title": "NPR's Stephen Thompson shares his list of underappreciated Christmas songs",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6074065/nprs-stephen-thompson-shares-his-list-of-underappreciated-christmas-songs",
-   "source": "NPR Music",
-   "topic": "Music",
-   "date": "2026-12-22T09:46:21.000Z"
-  },
-  {
-   "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-   "link": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T09:26:52.000Z"
-  },
-  {
-   "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-   "link": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T09:25:20.000Z"
-  },
-  {
-   "title": "Singapore jails man who punched passenger for reclining seat on flight",
-   "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-22T09:11:43.000Z"
-  },
-  {
-   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-   "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-22T09:07:35.000Z"
   }
  ]
 }
