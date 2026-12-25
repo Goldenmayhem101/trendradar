@@ -1,8 +1,113 @@
 {
- "updated": "2026-12-25T01:49:19.146Z",
+ "updated": "2026-12-25T11:05:30.183Z",
  "items": [
   {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR",
+   "topic": "World",
+   "date": "2026-12-25T10:56:42.000Z"
+  },
+  {
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T10:48:41.000Z"
+  },
+  {
+   "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T10:37:24.000Z"
+  },
+  {
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T10:04:12.000Z"
+  },
+  {
+   "title": "Singer Jill Scott is doing what she wants: 'Everything has led me to this place'",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place",
+   "source": "NPR Music",
+   "topic": "Music",
+   "date": "2026-12-25T10:00:00.000Z"
+  },
+  {
+   "title": "From gospel and bluegrass to country and neo soul. This is what Christmastime sounds like in Nashville",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6064887/from-gospel-and-bluegrass-to-country-and-neo-soul-this-is-what-christmastime-sounds-like-in-nashville",
+   "source": "NPR Culture",
+   "topic": "Culture",
+   "date": "2026-12-25T10:00:00.000Z"
+  },
+  {
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-25T09:57:25.000Z"
+  },
+  {
+   "title": "Israel finds its military most likely killed captive soldier in Gaza",
+   "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T09:54:06.000Z"
+  },
+  {
+   "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+   "source": "NPR",
+   "topic": "World",
+   "date": "2026-12-25T09:47:23.000Z"
+  },
+  {
+   "title": "The language of Jesus, on the lips of Syria’s children",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T09:28:42.000Z"
+  },
+  {
+   "title": "Syrians celebrate Christmas amid instability",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T09:00:52.000Z"
+  },
+  {
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T08:54:51.000Z"
+  },
+  {
+   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T08:49:21.000Z"
+  },
+  {
+   "title": "A Christmas of grief for Venezuela families six months after earthquake",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T08:46:24.000Z"
+  },
+  {
+   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+   "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-25T08:15:01.000Z"
+  },
+  {
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "topic": "World",
@@ -28,6 +133,13 @@
    "source": "Al Jazeera",
    "topic": "World",
    "date": "2026-12-25T00:36:09.000Z"
+  },
+  {
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-25T00:22:28.000Z"
   },
   {
    "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
@@ -518,118 +630,6 @@
    "source": "BBC News",
    "topic": "World",
    "date": "2026-12-24T01:46:12.000Z"
-  },
-  {
-   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-24T01:12:41.000Z"
-  },
-  {
-   "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-24T00:40:39.000Z"
-  },
-  {
-   "title": "US and China extend trade truce by 6 months, Trump administration says",
-   "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-24T00:30:20.000Z"
-  },
-  {
-   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-   "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-24T00:01:20.000Z"
-  },
-  {
-   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-24T00:00:00.000Z"
-  },
-  {
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-23T23:54:02.000Z"
-  },
-  {
-   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-   "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-23T23:37:15.000Z"
-  },
-  {
-   "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-   "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-23T23:36:16.000Z"
-  },
-  {
-   "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-23T23:23:27.000Z"
-  },
-  {
-   "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-23T23:08:24.000Z"
-  },
-  {
-   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-   "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-23T23:00:52.000Z"
-  },
-  {
-   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-23T23:00:48.000Z"
-  },
-  {
-   "title": "The complicated politics of Clint Eastwood",
-   "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-23T22:56:45.000Z"
-  },
-  {
-   "title": "The doctor taking on India's healthcare giants to save children",
-   "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-23T22:54:43.000Z"
-  },
-  {
-   "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-   "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-23T22:32:54.000Z"
-  },
-  {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-23T22:19:38.000Z"
   }
  ]
 }
