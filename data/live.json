@@ -1,19 +1,180 @@
 {
- "updated": "2026-12-30T17:17:14.662Z",
+ "updated": "2026-12-31T00:01:38.924Z",
  "items": [
   {
-   "title": "The worst hacks, breaches, and cyberattacks of 2026",
-   "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T23:29:19.000Z"
+  },
+  {
+   "title": "The 'quiet' Indian films that made a mark in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T23:17:53.000Z"
+  },
+  {
+   "title": "Cuban dissidents and human rights groups say government is cracking down",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
+   "source": "NPR",
+   "topic": "World",
+   "date": "2026-12-30T23:11:23.000Z"
+  },
+  {
+   "title": "The EPA won’t pull the plug on its online archive just yet",
+   "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-30T22:59:07.000Z"
+  },
+  {
+   "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+   "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T22:46:57.000Z"
+  },
+  {
+   "title": "How are Cubans reacting to the US attack on Havana?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T22:42:02.000Z"
+  },
+  {
+   "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T21:48:32.000Z"
+  },
+  {
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T21:03:27.000Z"
+  },
+  {
+   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+   "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T21:02:50.000Z"
+  },
+  {
+   "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T21:00:10.000Z"
+  },
+  {
+   "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+   "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T20:55:39.000Z"
+  },
+  {
+   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T20:41:40.000Z"
+  },
+  {
+   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+   "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T20:40:36.000Z"
+  },
+  {
+   "title": "Greece to enforce social media ban for under-15s from January 1",
+   "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
+   "date": "2026-12-30T20:35:04.000Z"
+  },
+  {
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T19:59:03.000Z"
+  },
+  {
+   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T19:17:46.000Z"
+  },
+  {
+   "title": "Is Kalshi stacked against the little guy?",
+   "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
    "source": "TechCrunch",
    "topic": "Tech",
-   "date": "2026-12-30T17:05:00.000Z"
+   "date": "2026-12-30T18:49:46.000Z"
+  },
+  {
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T18:49:24.000Z"
+  },
+  {
+   "title": "Trump signs ban on prediction market gambling involving war and death",
+   "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "source": "The Verge",
+   "topic": "Tech",
+   "date": "2026-12-30T18:25:25.000Z"
+  },
+  {
+   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T18:09:22.000Z"
   },
   {
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "topic": "World",
-   "date": "2026-12-30T17:04:41.000Z"
+   "date": "2026-12-30T18:02:06.000Z"
+  },
+  {
+   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T17:50:01.000Z"
+  },
+  {
+   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+   "source": "NPR",
+   "topic": "World",
+   "date": "2026-12-30T17:31:40.000Z"
+  },
+  {
+   "title": "Car leaves path of destruction in Colorado craft store crash",
+   "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "date": "2026-12-30T17:22:24.000Z"
+  },
+  {
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "source": "TechCrunch",
+   "topic": "Tech",
+   "date": "2026-12-30T17:05:00.000Z"
   },
   {
    "title": "Record crises, eroding rules: Is the world becoming more unstable?",
@@ -142,17 +303,17 @@
    "date": "2026-12-30T15:02:12.000Z"
   },
   {
-   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-   "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-30T15:00:00.000Z"
-  },
-  {
    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
    "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
    "source": "TechCrunch",
    "topic": "Tech",
+   "date": "2026-12-30T15:00:00.000Z"
+  },
+  {
+   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+   "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+   "source": "Al Jazeera",
+   "topic": "World",
    "date": "2026-12-30T15:00:00.000Z"
   },
   {
@@ -168,13 +329,6 @@
    "source": "The Verge",
    "topic": "Tech",
    "date": "2026-12-30T14:00:00.000Z"
-  },
-  {
-   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-30T13:03:45.000Z"
   },
   {
    "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
@@ -476,160 +630,6 @@
    "source": "BBC News",
    "topic": "World",
    "date": "2026-12-29T21:34:32.000Z"
-  },
-  {
-   "title": "Driver rescued alive after four days buried under snow in Kashmir",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T21:17:55.000Z"
-  },
-  {
-   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-   "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T21:06:31.000Z"
-  },
-  {
-   "title": "Why a white man is fighting to keep a Caribbean island Black",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T20:45:22.000Z"
-  },
-  {
-   "title": "Why has Trump attacked Cuba now?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T20:42:46.000Z"
-  },
-  {
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-29T20:15:00.000Z"
-  },
-  {
-   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "link": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T20:10:37.000Z"
-  },
-  {
-   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-29T20:01:21.000Z"
-  },
-  {
-   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-   "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-29T19:44:30.000Z"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-29T19:26:38.000Z"
-  },
-  {
-   "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-   "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-29T17:48:33.000Z"
-  },
-  {
-   "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-   "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-   "source": "NPR",
-   "topic": "World",
-   "date": "2026-12-29T17:36:55.000Z"
-  },
-  {
-   "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-   "link": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T16:47:17.000Z"
-  },
-  {
-   "title": "Russian attack on Ukraine kills three people",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T16:44:59.000Z"
-  },
-  {
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "date": "2026-12-29T16:44:33.000Z"
-  },
-  {
-   "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T16:39:01.000Z"
-  },
-  {
-   "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-   "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-29T16:30:00.000Z"
-  },
-  {
-   "title": "Why nuclear startups are supersizing their small modular reactors",
-   "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-29T16:17:00.000Z"
-  },
-  {
-   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T16:15:34.000Z"
-  },
-  {
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-29T16:05:00.000Z"
-  },
-  {
-   "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-   "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-   "source": "The Verge",
-   "topic": "Tech",
-   "date": "2026-12-29T16:04:50.000Z"
-  },
-  {
-   "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-   "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-   "source": "TechCrunch",
-   "topic": "Tech",
-   "date": "2026-12-29T16:00:00.000Z"
-  },
-  {
-   "title": "Finland boosts air defences after shooting down Russian missile",
-   "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-   "source": "Al Jazeera",
-   "topic": "World",
-   "date": "2026-12-29T15:53:32.000Z"
   }
  ]
 }
